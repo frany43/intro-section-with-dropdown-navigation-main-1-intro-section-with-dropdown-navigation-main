@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  
+  <title>Frontend Mentor | Intro section with dropdown navigation</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+
+  </style>
+</head>
+<body>
+  <header class="py-7">
+    <nav class="flex justify-between w-11/12 container mx-auto">
+      <img src="./images/logo.svg" alt="" class="h-[30px]">
+
+      <div class="hidden lg:block space-x-6 mr-[500px]">
+        <a href="" class="text-gray-500 hover:text-gray-950">Features</a>
+        <a href="" class="text-gray-500 hover:text-gray-950">Company</a>
+        <a href="" class="text-gray-500 hover:text-gray-950">Careers</a>
+        <a href="" class="text-gray-500 hover:text-gray-950">About</a>
+      </div>
+      <div class="hidden lg:block space-x-4">
+        <button class="text-gray-500 hover:text-gray-950 cursor-pointer">Login</button>
+        <button class="text-gray-500 border border-2 p-2 rounded-xl hover:text-gray-950 cursor-pointer">Register</button>
+      </div>
+      <img src="./images/icon-menu.svg" alt="" class="block lg:hidden">
+    </nav>
+  </header>
+
+  <main>
+    <section class=" lg:w-9/12 container mx-auto flex flex-col-reverse lg:flex-row">
+      <div class="lg:py-20 px-5 py-10 lg:px-10">
+        <h1 class="font-bold text-4xl lg:text-6xl">Make remote work</h1>
+        <p class="mt-[20px] text-gray-500 lg:pr-40 lg:mt-[40px]">Get your team in sync, no matter your location. Streamline processes, 
+  create team rituals, and watch productivity soar.</p>
+  <button class="ml-[120px] mt-[30px] p-4 bg-gray-950 text-gray-50 rounded-xl lg:ml-0 lg:w-[150px] h-[60px] lg:mt-[40px] hover:text-gray-950 hover:bg-gray-50 hover:border">Learn more</button>
+      </div>
+
+      <img src="./images/image-hero-desktop.png" alt="" class=" hidden lg:block h-[500px]" >
+      <img src="./images/image-hero-mobile.png" alt="" class="block lg:hidden">
+    </section>
+    <div class="flex justify-between lg:w-6/12 container px-5 mb-10 lg:pl-50">
+      <img src="./images/client-databiz.svg" alt="" class="h-[15px] w-[80px]">
+      <img src="./images/client-audiophile.svg" alt="" class="h-[30px] w-[50px]">
+      <img src="./images/client-meet.svg" alt="" class="h-[15px] w-[80px]">
+      <img src="./images/client-maker.svg" alt="" class="h-[20px] w-[80px]">
+    </div>
+  </main>
+
+  <!-- Features
+  Company
+  Careers
+  About
+
+  Login
+  Register
+
+  Make remote work
+
+  Get your team in sync, no matter your location. Streamline processes, 
+  create team rituals, and watch productivity soar.
+
+  Learn more
+  
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">Your Name Here</a>. -->
+  </div>
+</body>
+</html>
